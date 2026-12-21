@@ -9,6 +9,9 @@ parameters:
 	level: 7
 	phpVersion: 80200
 
+	bootstrapFiles:
+		- phpstan-bootstrap.php
+
 	scanDirectories:
 		- src
 

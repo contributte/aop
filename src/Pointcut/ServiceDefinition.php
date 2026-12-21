@@ -4,7 +4,7 @@ namespace Contributte\Aop\Pointcut;
 
 use Contributte\Aop\Exceptions\InvalidArgumentException;
 use Nette;
-use Nette\DI\Definition;
+use Nette\DI\Definitions\Definition;
 use ReflectionClass;
 use ReflectionMethod;
 
